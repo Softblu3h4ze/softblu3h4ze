@@ -10,7 +10,7 @@
 
 <br><br>
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=40&pause=1000&color=C5CED1&center=true&vCenter=true&width=1000&height=90&lines=Take+Care+Of+Your+Self+Honey)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=55&pause=1500&color=A6BABE&center=true&width=1200&height=90&lines=Take+Care+Of+Yourself+Honey)](https://git.io/typing-svg)
 
 <br>
 
